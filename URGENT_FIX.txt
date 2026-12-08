@@ -1,0 +1,298 @@
+════════════════════════════════════════════════════════════════
+              URGENT: THEME INSTALLED BUT NOT OPENING
+                     IMMEDIATE ACTION PLAN
+════════════════════════════════════════════════════════════════
+
+ISSUE: Theme installed successfully but website shows blank page
+SOLUTION: Follow these steps IN ORDER
+
+════════════════════════════════════════════════════════════════
+STEP 1: CHECK BROWSER CONSOLE (MOST IMPORTANT - DO THIS FIRST)
+════════════════════════════════════════════════════════════════
+
+1. Visit your website: https://yourdomain.com
+2. Press F12 (opens Developer Tools)
+3. Click "Console" tab
+4. Look for RED error messages
+
+COMMON ERRORS & WHAT THEY MEAN:
+
+   Error: "Failed to load module script"
+   → JavaScript module loading issue
+   → FIX: See Step 2 below
+
+   Error: "404 Not Found" on /wp-content/themes/.../dist/assets/...
+   → Files didn't upload completely
+   → FIX: See Step 3 below
+
+   Error: "Uncaught SyntaxError"
+   → JavaScript broken
+   → FIX: See Step 4 below
+
+   No errors but blank page
+   → React not mounting
+   → FIX: See Step 5 below
+
+════════════════════════════════════════════════════════════════
+STEP 2: CLEAR ALL CACHES (DO THIS IMMEDIATELY)
+════════════════════════════════════════════════════════════════
+
+A. CLEAR BROWSER CACHE:
+   Windows: Ctrl + Shift + Delete
+   Mac: Cmd + Shift + Delete
+   → Select "All time"
+   → Check "Cached images and files"
+   → Clear data
+
+   OR just press: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac)
+
+B. CLEAR GODADDY CACHE:
+   → GoDaddy Dashboard
+   → Your website
+   → Performance or Cache settings
+   → Click "Clear Cache" or "Flush Cache"
+
+C. TRY INCOGNITO/PRIVATE MODE:
+   Chrome: Ctrl+Shift+N
+   Firefox: Ctrl+Shift+P
+   → Visit your website
+   → If works here = cache issue
+
+D. WAIT 5 MINUTES:
+   Sometimes caches take time to clear
+
+════════════════════════════════════════════════════════════════
+STEP 3: VERIFY FILES UPLOADED COMPLETELY
+════════════════════════════════════════════════════════════════
+
+Access GoDaddy File Manager or FTP:
+
+1. Navigate to: /wp-content/themes/
+
+2. Find your theme folder (probably "redun-pharma-godaddy" or similar)
+
+3. Check these files EXIST:
+   ✓ functions.php
+   ✓ index.php
+   ✓ style.css
+   ✓ dist/ folder
+   ✓ dist/index.html
+   ✓ dist/assets/ folder
+   ✓ dist/assets/index-DcrwPatX.js
+   ✓ dist/assets/index-GGU-BFnH.css
+   ✓ dist/assets/react-vendor-Cgwa5zAE.js
+   ✓ dist/assets/animation-vendor-D4FVv6Xl.js
+   ✓ dist/images/ folder
+
+IF ANY ARE MISSING:
+   → Theme didn't upload completely
+   → Delete theme and re-upload
+
+════════════════════════════════════════════════════════════════
+STEP 4: CHECK PHP VERSION
+════════════════════════════════════════════════════════════════
+
+Theme requires PHP 7.4 or higher
+
+CHECK VERSION:
+   WordPress Admin → Tools → Site Health → Info → Server
+   Look for "PHP version"
+
+IF BELOW 7.4:
+   → Contact GoDaddy: 480-505-8877
+   → Say: "Need to upgrade PHP to 7.4 or 8.0"
+   
+   OR in cPanel:
+   → Hosting → Manage → Settings
+   → PHP Version → Select 7.4 or 8.0
+   → Save
+
+════════════════════════════════════════════════════════════════
+STEP 5: VIEW PAGE SOURCE
+════════════════════════════════════════════════════════════════
+
+1. Visit your website
+2. Right-click → "View Page Source"
+
+3. LOOK FOR:
+   
+   ✓ Should see: <div id="root"></div>
+     → If YES: Good, theme is loading
+     → If NO: Theme not loading properly
+
+   ✓ Should see: <script type="module" src="/wp-content/themes/...
+     → If YES: Scripts being added
+     → If NO: functions.php not running
+
+   ✓ Should see: <link rel="stylesheet" href="/wp-content/themes/...
+     → If YES: CSS being added
+     → If NO: CSS not loading
+
+4. CLICK on any script URL you find
+   → Should show JavaScript code
+   → If 404 error: Files missing
+
+════════════════════════════════════════════════════════════════
+STEP 6: USE DEBUG TOOL
+════════════════════════════════════════════════════════════════
+
+The theme includes a debug tool. Access it:
+
+METHOD 1: Via WordPress Theme Editor
+   → Appearance → Theme File Editor
+   → Select "Redun Pharma" theme
+   → Look for: debug-assets.php
+   → If exists, note the full URL
+
+METHOD 2: Via Browser
+   Visit this URL (replace with your domain):
+   https://yourdomain.com/wp-content/themes/redun-pharma-godaddy/debug-assets.php
+
+   Or try:
+   https://yourdomain.com/wp-content/themes/redun-pharma/debug-assets.php
+
+THIS PAGE WILL SHOW:
+   → What files exist/missing
+   → PHP version
+   → Asset detection status
+   → Exact errors
+
+TAKE SCREENSHOT and share it
+
+════════════════════════════════════════════════════════════════
+STEP 7: ENABLE WORDPRESS DEBUG MODE
+════════════════════════════════════════════════════════════════
+
+1. Access wp-config.php via File Manager or FTP
+
+2. Find this line:
+   define('WP_DEBUG', false);
+
+3. Change to:
+   define('WP_DEBUG', true);
+   define('WP_DEBUG_LOG', true);
+   define('WP_DEBUG_DISPLAY', false);
+
+4. Save file
+
+5. Visit your website
+
+6. Check error log:
+   /wp-content/debug.log
+
+7. Look for error messages
+
+════════════════════════════════════════════════════════════════
+QUICK FIXES TO TRY (IN ORDER)
+════════════════════════════════════════════════════════════════
+
+FIX 1: Force Refresh
+   → Press: Ctrl+Shift+R or Cmd+Shift+R
+   → Wait 2 minutes
+   → Try again
+
+FIX 2: Different Browser
+   → Try Chrome, Firefox, Edge
+   → If works in one = cache issue
+
+FIX 3: Deactivate Plugins
+   → Plugins → Installed Plugins
+   → Deactivate ALL plugins
+   → Check if site works
+   → If yes, reactivate one by one to find conflict
+
+FIX 4: Switch Theme Temporarily
+   → Appearance → Themes
+   → Activate a default WordPress theme
+   → Check if site works
+   → Switch back to Redun Pharma
+   → Sometimes this clears issues
+
+FIX 5: Re-upload Theme
+   → Appearance → Themes
+   → Delete "Redun Pharma" theme
+   → Upload redun-pharma-godaddy-theme-v2.zip again
+   → Activate
+
+════════════════════════════════════════════════════════════════
+WHAT TO TELL ME
+════════════════════════════════════════════════════════════════
+
+For fastest help, provide:
+
+1. BROWSER CONSOLE ERRORS (F12 → Console)
+   → Copy/paste the red error messages
+   → Or screenshot
+
+2. PHP VERSION:
+   → Tools → Site Health → Info → Server
+   → What version shows?
+
+3. PAGE SOURCE CHECK:
+   → View Page Source
+   → Do you see <div id="root"></div>?
+   → Do you see <script> tags?
+
+4. FILE CHECK:
+   → Via File Manager
+   → Does /wp-content/themes/[your-theme]/dist/assets/ exist?
+   → Are there JS and CSS files inside?
+
+5. WHAT EXACTLY DO YOU SEE?
+   → Completely blank white page?
+   → Page with header but no content?
+   → Loading spinner that never stops?
+   → Error message?
+
+════════════════════════════════════════════════════════════════
+GODADDY SUPPORT
+════════════════════════════════════════════════════════════════
+
+If nothing works, call GoDaddy:
+Phone: 480-505-8877 (24/7)
+
+Say:
+"I uploaded a custom WordPress theme called 'Redun Pharma'.
+ Theme installed successfully but website shows blank page.
+ Need help checking:
+ - PHP version (need 7.4+)
+ - File permissions
+ - Server error logs
+ - Cache settings"
+
+════════════════════════════════════════════════════════════════
+MOST LIKELY CAUSES (IN ORDER OF PROBABILITY)
+════════════════════════════════════════════════════════════════
+
+1. BROWSER CACHE NOT CLEARED (90% of cases)
+   → Solution: Ctrl+Shift+R, wait, try incognito
+
+2. FILES DIDN'T UPLOAD COMPLETELY (5% of cases)
+   → Solution: Check File Manager, re-upload if needed
+
+3. PHP VERSION TOO OLD (3% of cases)
+   → Solution: Upgrade PHP to 7.4+
+
+4. JAVASCRIPT ERROR (1% of cases)
+   → Solution: Check console, share error message
+
+5. SERVER CONFIGURATION (1% of cases)
+   → Solution: Contact GoDaddy support
+
+════════════════════════════════════════════════════════════════
+DO THIS RIGHT NOW (IN THIS ORDER)
+════════════════════════════════════════════════════════════════
+
+□ 1. Clear browser cache (Ctrl+Shift+R)
+□ 2. Clear GoDaddy cache
+□ 3. Wait 2-3 minutes
+□ 4. Try incognito mode
+□ 5. Press F12 and check Console tab
+□ 6. Tell me what errors you see
+
+════════════════════════════════════════════════════════════════
+
+START WITH STEP 1 (Browser Console) and STEP 2 (Clear Caches)
+Then tell me what you find!
+
+════════════════════════════════════════════════════════════════

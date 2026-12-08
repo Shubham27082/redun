@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Smooth scrolling for reduced motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Custom Components */
+@layer components {
+  /* Container */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 lg:px-8;
+  }
+
+  /* Section Spacing */
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  /* Gradient Overlays */
+  .gradient-overlay-burgundy {
+    background: linear-gradient(135deg, rgba(118, 26, 43, 0.95) 0%, rgba(93, 21, 34, 0.98) 100%);
+  }
+
+  .gradient-overlay-primary {
+    background: linear-gradient(135deg, rgba(166, 25, 37, 0.9) 0%, rgba(125, 16, 27, 0.95) 100%);
+  }
+
+  /* Glass Morphism */
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-primary rounded-lg transition-all duration-300 hover:bg-primary-dark hover:shadow-strong hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-primary bg-transparent border-2 border-primary rounded-lg transition-all duration-300 hover:bg-primary hover:text-white hover:shadow-medium;
+  }
+
+  /* Card Styles */
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-strong;
+  }
+
+  /* Animated Underline */
+  .link-underline {
+    @apply relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full;
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary to-burgundy bg-clip-text text-transparent;
+  }
+
+  .bg-pattern-dots {
+    background-image: radial-gradient(circle, rgba(118, 26, 43, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  /* Custom Scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-burgundy rounded-full hover:bg-primary;
+  }
+
+  /* Image Zoom on Hover */
+  .img-zoom-container {
+    @apply overflow-hidden rounded-lg;
+  }
+
+  .img-zoom {
+    @apply transition-transform duration-700 ease-out;
+  }
+
+  .img-zoom-container:hover .img-zoom {
+    @apply scale-110;
+  }
+}
+
+/* Custom Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(166, 25, 37, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(166, 25, 37, 0.6);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Loading Animation */
+.loader {
+  @apply w-16 h-16 border-4 border-blush border-t-primary rounded-full animate-spin;
+}
+
+/* Number Counter Animation */
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-number {
+  animation: countUp 0.8s ease-out;
+}
+
+/* Blog Article Content Styles */
+.article-content {
+  @apply text-gray-700 leading-relaxed;
+}
+
+.article-content h2 {
+  @apply text-3xl font-bold text-charcoal mt-12 mb-6;
+}
+
+.article-content h3 {
+  @apply text-2xl font-bold text-charcoal mt-10 mb-4;
+}
+
+.article-content h4 {
+  @apply text-xl font-semibold text-charcoal mt-8 mb-3;
+}
+
+.article-content p {
+  @apply text-lg leading-relaxed mb-6;
+}
+
+.article-content ul {
+  @apply list-disc list-inside mb-6 space-y-3;
+}
+
+.article-content ul li {
+  @apply text-lg ml-4;
+}
+
+.article-content strong {
+  @apply font-semibold text-charcoal;
+}
+
+.article-content a {
+  @apply text-primary hover:text-burgundy underline transition-colors;
+}
+
+.article-content blockquote {
+  @apply border-l-4 border-primary pl-6 py-4 my-8 bg-rose/30 rounded-r-lg italic text-gray-700;
+}
