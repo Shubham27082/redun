@@ -22,7 +22,7 @@ export const navigationLinks = [
 export const aboutContent = {
   title: "Who We Are",
   subtitle: "A Bangalore-Based API Manufacturer",
-  description: "We started Redun Pharma in 2011 with one goal: help India make its own pharmaceutical ingredients instead of importing them. Our team combines decades of chemical engineering experience with modern manufacturing practices. Operating from our GMP-certified facility, we focus on doing things right—quality testing at every step, validated processes, and on-time delivery.",
+  description: "We started Redun Pharma in 2011 with one goal: help India make its own pharmaceutical ingredients instead of importing them. Our team combines decades of chemical engineering experience with modern manufacturing practices. Operating from our GMP-certified facility, we focus on doing things right - quality testing at every step, validated processes, and on-time delivery.",
   image: "/images/home2.jpg"
 };
 
@@ -152,7 +152,7 @@ export const products = [
       "Direct Factor Xa inhibitor",
       "Used for stroke prevention in AFib",
       "Treatment of DVT and PE",
-      "Under development—contact for timeline"
+      "Under development - contact for timeline"
     ],
     image: "/images/product-apixaban.png",
     status: "Under Development"
@@ -162,12 +162,12 @@ export const products = [
     name: "Brinzolamide",
     category: "development",
     therapeuticClass: "Ophthalmic / Glaucoma & Ocular Hypertension",
-    description: "An eye drop ingredient for glaucoma and high eye pressure. It's a carbonic anhydrase inhibitor—basically, it reduces fluid production in the eye to lower pressure and prevent optic nerve damage. Currently in development.",
+    description: "An eye drop ingredient for glaucoma and high eye pressure. It's a carbonic anhydrase inhibitor - basically, it reduces fluid production in the eye to lower pressure and prevent optic nerve damage. Currently in development.",
     highlights: [
       "Reduces intraocular pressure",
       "For glaucoma and ocular hypertension",
       "Can be used alone or combined with other eye drops",
-      "Under development—contact for timeline"
+      "Under development - contact for timeline"
     ],
     image: "/images/product-brinzolamide.png",
     status: "Under Development"
@@ -177,12 +177,12 @@ export const products = [
     name: "Aprepitant",
     category: "development",
     therapeuticClass: "Antiemetic / Chemotherapy-Induced Nausea",
-    description: "Prevents nausea and vomiting from chemotherapy. It's a neurokinin-1 receptor blocker—it stops the signals that trigger nausea. Used alongside chemo to help patients tolerate treatment better. Coming soon to our production line.",
+    description: "Prevents nausea and vomiting from chemotherapy. It's a neurokinin-1 receptor blocker - it stops the signals that trigger nausea. Used alongside chemo to help patients tolerate treatment better. Coming soon to our production line.",
     highlights: [
       "Prevents chemo-induced nausea",
       "Long-acting protection",
       "NK-1 receptor antagonist",
-      "Under development—contact for timeline"
+      "Under development - contact for timeline"
     ],
     image: "/images/product-apripotent.png",
     status: "Under Development"
@@ -230,8 +230,8 @@ export const sourcing = {
   values: [
     "GMP-certified facility in Bangalore",
     "Consistent quality across batches",
-    "Lower environmental impact—we minimize waste",
-    "Local production—less import dependency",
+    "Lower environmental impact - we minimize waste",
+    "Local production - less import dependency",
     "Competitive pricing with reliable delivery",
     "Experienced team that knows pharmaceutical manufacturing"
   ],
