@@ -1,11 +1,16 @@
 import { motion, useInView } from 'framer-motion';
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { Check } from 'lucide-react';
-import { products } from '../../data/content';
+import { products, productCategories } from '../../data/content';
 
 const Products = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const [selectedCategory, setSelectedCategory] = useState('all');
+
+  const filteredProducts = selectedCategory === 'all' 
+    ? products 
+    : products.filter(p => p.category === selectedCategory);
 
   return (
     <section id="products" ref={ref} className="section-padding bg-gradient-to-br from-ivory via-white to-blush/30">
@@ -13,15 +18,56 @@ const Products = () => {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          className="text-center mb-16"
+          className="text-center mb-12"
         >
           <h2 className="text-4xl lg:text-5xl font-heading font-black text-burgundy mb-4">
             Our Products
           </h2>
         </motion.div>
 
+        {/* Product Category Filter */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.2 }}
+          className="flex justify-center mb-12"
+        >
+          <div className="inline-flex bg-white rounded-lg shadow-md border border-primary/20 p-1">
+            <button
+              onClick={() => setSelectedCategory('all')}
+              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+                selectedCategory === 'all'
+                  ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
+                  : 'text-charcoal hover:bg-gray-50'
+              }`}
+            >
+              All Products
+            </button>
+            <button
+              onClick={() => setSelectedCategory('existing')}
+              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+                selectedCategory === 'existing'
+                  ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
+                  : 'text-charcoal hover:bg-gray-50'
+              }`}
+            >
+              {productCategories.existing}
+            </button>
+            <button
+              onClick={() => setSelectedCategory('development')}
+              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+                selectedCategory === 'development'
+                  ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
+                  : 'text-charcoal hover:bg-gray-50'
+              }`}
+            >
+              {productCategories.development}
+            </button>
+          </div>
+        </motion.div>
+
         <div className="space-y-16">
-          {products.map((product, index) => (
+          {filteredProducts.map((product, index) => (
             <motion.div
               key={product.id}
               initial={{ opacity: 0, y: 50 }}
@@ -54,6 +100,17 @@ const Products = () => {
                       <div className="text-2xl font-bold text-burgundy mb-2">{product.name}</div>
                       <div className="text-sm text-charcoal/60">Pharmaceutical Product</div>
                     </div>
+                  </div>
+                  
+                  {/* Status Badge */}
+                  <div className="absolute top-4 right-4">
+                    <span className={`inline-block px-4 py-2 rounded-full text-xs font-bold shadow-md ${
+                      product.status === 'Available' 
+                        ? 'bg-green-500 text-white' 
+                        : 'bg-orange-500 text-white'
+                    }`}>
+                      {product.status}
+                    </span>
                   </div>
                 </div>
               </div>

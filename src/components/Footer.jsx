@@ -6,7 +6,13 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const scrollToSection = (href) => {
-    const element = document.querySelector(href);
+    // Handle different href formats
+    let targetId = href;
+    if (href.startsWith('/#')) {
+      targetId = href.substring(1); // Remove the leading /
+    }
+    
+    const element = document.querySelector(targetId);
     if (element) {
       const offset = 80;
       const elementPosition = element.getBoundingClientRect().top;
@@ -65,8 +71,12 @@ const Footer = () => {
                   <a
                     href={link.href}
                     onClick={(e) => {
-                      e.preventDefault();
-                      scrollToSection(link.href);
+                      // Only prevent default for hash links
+                      if (link.href.includes('#')) {
+                        e.preventDefault();
+                        scrollToSection(link.href);
+                      }
+                      // Let /blog and other routes navigate normally
                     }}
                     className="text-white/75 hover:text-champagne transition-colors duration-300 inline-block text-[15px] hover:translate-x-1 transform transition-transform"
                   >
@@ -126,10 +136,24 @@ const Footer = () => {
               © {currentYear} {companyInfo.name}. All rights reserved.
             </p>
             <div className="flex space-x-6 text-sm">
-              <a href="#" className="text-white/60 hover:text-champagne transition-colors">
+              <a 
+                href="/#contact" 
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('/#contact');
+                }}
+                className="text-white/60 hover:text-champagne transition-colors"
+              >
                 Privacy Policy
               </a>
-              <a href="#" className="text-white/60 hover:text-champagne transition-colors">
+              <a 
+                href="/#contact" 
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('/#contact');
+                }}
+                className="text-white/60 hover:text-champagne transition-colors"
+              >
                 Terms of Service
               </a>
             </div>

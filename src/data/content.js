@@ -22,7 +22,7 @@ export const navigationLinks = [
 export const aboutContent = {
   title: "Who We Are",
   subtitle: "A Bangalore-Based API Manufacturer",
-  description: "We started Redun Pharma in 2011 with one goal: help India make its own pharmaceutical ingredients instead of importing them. Our team combines decades of chemical engineering experience with modern manufacturing practices. We're not the biggest, but we focus on doing things right—quality testing at every step, GMP-certified processes, and on-time delivery.",
+  description: "We started Redun Pharma in 2011 with one goal: help India make its own pharmaceutical ingredients instead of importing them. Our team combines decades of chemical engineering experience with modern manufacturing practices. Operating from our GMP-certified facility, we focus on doing things right—quality testing at every step, validated processes, and on-time delivery.",
   image: "/images/home2.jpg"
 };
 
@@ -56,12 +56,6 @@ export const journey = {
       icon: "building"
     },
     {
-      year: "2024",
-      title: "Got GMP Certified",
-      description: "After years of building our processes and facility, we achieved GMP certification. This opened doors to work with larger pharmaceutical partners who need certified suppliers.",
-      icon: "shield-check"
-    },
-    {
       year: "2025",
       title: "Commercial Production",
       description: "Started full-scale commercial manufacturing. We now produce APIs for cardiovascular and ophthalmic medications, with more in the pipeline.",
@@ -93,10 +87,18 @@ export const capabilities = [
   }
 ];
 
+// Product categories
+export const productCategories = {
+  existing: "Existing Products",
+  development: "Under Development"
+};
+
 export const products = [
+  // EXISTING PRODUCTS
   {
     id: 1,
     name: "Sacubitril Sodium",
+    category: "existing",
     therapeuticClass: "Cardiovascular / Heart Failure",
     description: "This is one of the two key ingredients in Entresto, a heart failure medication. We produce the Sacubitril Sodium API that pharmaceutical companies use to formulate the final drug. It's typically combined with Valsartan to help heart failure patients.",
     highlights: [
@@ -105,11 +107,13 @@ export const products = [
       "Helps reduce hospital readmissions",
       "Made under GMP standards with batch testing"
     ],
-    image: "/images/product-sacubitril-sodium.png"
+    image: "/images/product-sacubitril-sodium.png",
+    status: "Available"
   },
   {
     id: 2,
     name: "Sacubitril Valsartan Trisodium",
+    category: "existing",
     therapeuticClass: "Cardiovascular / Heart Failure",
     description: "This is the combined salt form of Sacubitril and Valsartan in one molecule. Some pharmaceutical companies prefer this form for their formulations. Like the separate ingredients, it's used to make heart failure medications.",
     highlights: [
@@ -118,59 +122,70 @@ export const products = [
       "Alternative to separate mixing of ingredients",
       "Quality tested to pharmaceutical standards"
     ],
-    image: "/images/product-sacubitril-valsartan.png"
+    image: "/images/product-sacubitril-valsartan.png",
+    status: "Available"
   },
   {
     id: 3,
+    name: "Nepafenac",
+    category: "existing",
+    therapeuticClass: "Ophthalmic / NSAID",
+    description: "An anti-inflammatory eye drop used after cataract surgery. It reduces pain and swelling. The molecule penetrates the cornea and activates where it's needed.",
+    highlights: [
+      "Post-cataract surgery pain relief",
+      "NSAID for eye inflammation",
+      "Good corneal penetration",
+      "Available for production"
+    ],
+    image: "/images/product-nepafenac.png",
+    status: "Available"
+  },
+  
+  // UNDER DEVELOPMENT PRODUCTS
+  {
+    id: 4,
+    name: "Apixaban",
+    category: "development",
+    therapeuticClass: "Anticoagulant / Cardiovascular",
+    description: "A direct oral anticoagulant (DOAC) used to prevent blood clots and reduce the risk of stroke in patients with atrial fibrillation. It's also used to treat and prevent deep vein thrombosis (DVT) and pulmonary embolism (PE).",
+    highlights: [
+      "Direct Factor Xa inhibitor",
+      "Used for stroke prevention in AFib",
+      "Treatment of DVT and PE",
+      "Under development—contact for timeline"
+    ],
+    image: "/images/product-apixaban.png",
+    status: "Under Development"
+  },
+  {
+    id: 5,
     name: "Brinzolamide",
+    category: "development",
     therapeuticClass: "Ophthalmic / Glaucoma & Ocular Hypertension",
     description: "An eye drop ingredient for glaucoma and high eye pressure. It's a carbonic anhydrase inhibitor—basically, it reduces fluid production in the eye to lower pressure and prevent optic nerve damage. Currently in development.",
     highlights: [
       "Reduces intraocular pressure",
       "For glaucoma and ocular hypertension",
       "Can be used alone or combined with other eye drops",
-      "Launching soon—contact us for timeline"
+      "Under development—contact for timeline"
     ],
-    image: "/images/product-brinzolamide.png"
-  },
-  {
-    id: 4,
-    name: "Nebivolol Hydrochloride",
-    therapeuticClass: "Cardiovascular / Hypertension",
-    description: "A beta-blocker for high blood pressure and heart failure. It relaxes blood vessels to improve blood flow. We're evaluating this API for future production—reach out if you're interested.",
-    highlights: [
-      "Beta-blocker for hypertension",
-      "Also used in heart failure management",
-      "Can be prescribed alone or with other BP medications",
-      "Under evaluation for commercial production"
-    ],
-    image: "/images/product-nebivolol.png"
-  },
-  {
-    id: 5,
-    name: "Nepafenac",
-    therapeuticClass: "Ophthalmic / NSAID",
-    description: "An anti-inflammatory eye drop used after cataract surgery. It reduces pain and swelling. The molecule penetrates the cornea and activates where it's needed. We're working on bringing this to production.",
-    highlights: [
-      "Post-cataract surgery pain relief",
-      "NSAID for eye inflammation",
-      "Good corneal penetration",
-      "In development—contact for availability"
-    ],
-    image: "/images/product-nepafenac.png"
+    image: "/images/product-brinzolamide.png",
+    status: "Under Development"
   },
   {
     id: 6,
-    name: "Apripotent",
+    name: "Aprepitant",
+    category: "development",
     therapeuticClass: "Antiemetic / Chemotherapy-Induced Nausea",
     description: "Prevents nausea and vomiting from chemotherapy. It's a neurokinin-1 receptor blocker—it stops the signals that trigger nausea. Used alongside chemo to help patients tolerate treatment better. Coming soon to our production line.",
     highlights: [
       "Prevents chemo-induced nausea",
       "Long-acting protection",
       "NK-1 receptor antagonist",
-      "Launching soon"
+      "Under development—contact for timeline"
     ],
-    image: "/images/product-apripotent.png"
+    image: "/images/product-apripotent.png",
+    status: "Under Development"
   }
 ];
 
