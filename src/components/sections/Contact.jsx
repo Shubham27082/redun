@@ -48,7 +48,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">
-                      HEAD OFFICE
+                      Factory and Laboratory
                     </div>
                     <h3 className="text-2xl font-bold text-primary mb-2">
                       {companyInfo.name}
