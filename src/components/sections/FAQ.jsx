@@ -9,8 +9,8 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: "Which is the best API manufacturing company in Bangalore?",
-      answer: "Redun Pharma LLP stands out as a trusted API manufacturing company in Bangalore, known for GMP-certified production, quality-driven processes, and a commitment to delivering high-purity APIs for pharmaceutical formulations."
+      question: "Which is the best API manufacturing company in Peenya Industrial Area, Bangalore?",
+      answer: "Redun Pharma LLP stands out as a trusted API manufacturing company, known for GMP-certified production, quality-driven processes, and a commitment to delivering high-purity APIs for pharmaceutical formulations."
     },
     {
       question: "Does Redun Pharma manufacture APIs in-house?",
@@ -18,7 +18,7 @@ const FAQ = () => {
     },
     {
       question: "What types of APIs does Redun Pharma produce?",
-      answer: "Redun Pharma specializes in cardiovascular APIs. Currently available: Sacubitril Sodium and Sacubitril Valsartan Trisodium for heart failure management. Launching Soon: Brinzolamide (ophthalmic/glaucoma treatment) and Apripotent (antiemetic for chemotherapy-induced nausea prevention)."
+      answer: "Redun Pharma specializes in cardiovascular and ophthalmic APIs. Currently available: Sacubitril Sodium, Sacubitril Valsartan Trisodium (cardiovascular/heart failure), and Nepafenac (ophthalmic/post-cataract surgery). Under development: Apixaban (anticoagulant), Brinzolamide (ophthalmic/glaucoma), and Aprepitant (antiemetic for chemotherapy-induced nausea)."
     },
     {
       question: "How does Redun Pharma ensure the quality of its APIs?",

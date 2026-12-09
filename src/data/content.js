@@ -29,6 +29,10 @@ export const aboutContent = {
 export const statistics = [
   {
     number: "3+",
+    label: "APIs for Which Drug Licences Have Been Obtained and Commercialized",
+  },
+  {
+    number: "3+",
     label: "APIs Under Development & Scale-up",
   },
   {
@@ -72,10 +76,10 @@ export const capabilities = [
     image: "/images/API Development & Manufacturing.png"
   },
   {
-    title: "Contract API Manufacturing",
+    title: "API Manufacturing in Leased Facility",
     description: "Production at a GMP-certified site in Peenya, leveraging shared infrastructure and agreed equipment access for efficient scale.",
     icon: "factory",
-    image: "/images/Contract Manufacturing.png"
+    image: "/images/API Manufacturing in Leased Facility.png"
   },
   {
     title: "R&D & Process Optimisation",
@@ -111,7 +115,7 @@ export const products = [
       "Helps reduce hospital readmissions",
       "Made under GMP standards with batch testing"
     ],
-    image: "/images/product-sacubitril-sodium.png",
+    image: "/images/product-sacubitril-sodium.jpg",
     status: "Available"
   },
   {

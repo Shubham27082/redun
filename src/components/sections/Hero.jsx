@@ -14,14 +14,14 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
+    <section id="home" className="relative h-screen w-full flex items-center overflow-hidden">
       {/* Background Video */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 w-full h-full z-0">
         <motion.div
-          initial={{ scale: 1.1 }}
-          animate={{ scale: 1 }}
+          initial={{ scale: 1.1, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.5, ease: 'easeOut' }}
-          className="w-full h-full"
+          className="w-full h-full relative"
         >
           {/* Video Background */}
           <video
@@ -30,45 +30,39 @@ const Hero = () => {
             muted
             playsInline
             preload="auto"
-            className="w-full h-full object-cover"
-            poster="/images/home_cover.jpg"
-            style={{ objectFit: 'cover', objectPosition: 'center' }}
-          >
-            <source src="/videos/home_cover.mp4" type="video/mp4" />
-            <source src="/videos/home_cover.webm" type="video/webm" />
-          </video>
-          
-          {/* Fallback Image */}
-          <img
-            src="/images/home_cover.jpg"
-            alt="Advanced pharmaceutical manufacturing facility"
-            className="w-full h-full object-cover absolute inset-0 -z-10"
-            onError={(e) => {
-              // If home_cover.jpg fails, use the original hero image
-              e.target.src = "/images/hero-pharma-manufacturing.jpg";
+            className="absolute inset-0 w-full h-full object-cover z-10"
+            onLoadedData={(e) => {
+              console.log('Video loaded successfully');
+              e.target.play().catch(err => console.error('Video autoplay failed:', err));
             }}
-          />
+            onError={(e) => {
+              console.error('Video failed to load:', e);
+            }}
+          >
+            <source src="/videos/home_cover_video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </motion.div>
         
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30 z-20" />
         
         {/* Decorative Elements */}
-        <div className="absolute inset-0 opacity-20">
+        <div className="absolute inset-0 opacity-20 z-30">
           <div className="absolute top-20 left-20 w-72 h-72 bg-primary rounded-full blur-3xl" />
           <div className="absolute bottom-20 right-20 w-96 h-96 bg-burgundy rounded-full blur-3xl" />
         </div>
       </div>
 
       {/* Content */}
-      <div className="container-custom relative z-10 py-32 lg:py-40">
-        <div className="max-w-4xl">
+      <div className="container-custom relative z-40 py-32 md:py-36 lg:py-40">
+        <div className="max-w-4xl pt-8 md:pt-12 lg:pt-16">
           {/* Main Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white mb-6 leading-tight"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white mb-4 md:mb-6 leading-tight"
           >
             {companyInfo.tagline.split(' ').map((word, index) => (
               <motion.span
@@ -88,7 +82,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1, duration: 0.6 }}
-            className="text-xl md:text-2xl text-white/90 mb-10 max-w-3xl leading-relaxed"
+            className="text-lg sm:text-xl md:text-2xl text-white/90 mb-8 md:mb-10 max-w-3xl leading-relaxed"
           >
             {companyInfo.description}
           </motion.p>
@@ -98,7 +92,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}
-            className="flex flex-wrap gap-4"
+            className="flex flex-col sm:flex-row flex-wrap gap-4"
           >
             <motion.a
               href="#contact"
@@ -108,7 +102,7 @@ const Hero = () => {
               }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="btn-primary text-lg px-10 py-5 shadow-strong"
+              className="btn-primary text-base md:text-lg px-8 md:px-10 py-4 md:py-5 shadow-strong text-center"
             >
               Start Your Enquiry
             </motion.a>
@@ -121,7 +115,7 @@ const Hero = () => {
               }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center justify-center px-10 py-5 text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-lg transition-all duration-300 hover:bg-white/20"
+              className="inline-flex items-center justify-center px-8 md:px-10 py-4 md:py-5 text-base md:text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-lg transition-all duration-300 hover:bg-white/20"
             >
               Learn More
             </motion.a>
@@ -132,28 +126,28 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.4, duration: 0.6 }}
-            className="mt-16 flex flex-wrap items-center gap-8"
+            className="mt-10 md:mt-16 flex flex-wrap items-center gap-4 md:gap-8"
           >
             {/* Prominent GMP Badge */}
-            <div className="flex items-center space-x-3 bg-primary/20 backdrop-blur-md border-2 border-primary/50 rounded-lg px-6 py-3">
-              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
-                <span className="text-white text-lg font-bold">✓</span>
+            <div className="flex items-center space-x-2 md:space-x-3 bg-primary/20 backdrop-blur-md border-2 border-primary/50 rounded-lg px-4 md:px-6 py-2 md:py-3">
+              <div className="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-base md:text-lg font-bold">✓</span>
               </div>
-              <span className="text-white text-base font-bold">GMP Certified</span>
+              <span className="text-white text-sm md:text-base font-bold">GMP Certified</span>
             </div>
             
             <div className="flex items-center space-x-2 text-white/80">
-              <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
-                <span className="text-white text-sm font-bold">✓</span>
+              <div className="w-6 h-6 md:w-8 md:h-8 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-xs md:text-sm font-bold">✓</span>
               </div>
-              <span className="text-sm font-medium">Quality Controlled</span>
+              <span className="text-xs md:text-sm font-medium">Quality Controlled</span>
             </div>
             
             <div className="flex items-center space-x-2 text-white/80">
-              <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
-                <span className="text-white text-sm font-bold">✓</span>
+              <div className="w-6 h-6 md:w-8 md:h-8 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-xs md:text-sm font-bold">✓</span>
               </div>
-              <span className="text-sm font-medium">ISO Standards</span>
+              <span className="text-xs md:text-sm font-medium">ISO Standards</span>
             </div>
           </motion.div>
         </div>
@@ -164,7 +158,7 @@ const Hero = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-40"
       >
         <motion.button
           onClick={() => scrollToSection('#about')}

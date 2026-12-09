@@ -12,8 +12,8 @@ const iconMap = {
 
 // Map capability images
 const capabilityImages = {
-  'API Development & Manufacturing': '/images/API Development & Manufacturing.png',
-  'Contract API Manufacturing': '/images/Contract Manufacturing.png',
+  'API Development & Manufacturing': '/images/API Development & Manufacturing1.png',
+  'API Manufacturing in Leased Facility': '/images/API Manufacturing in Leased Facility.png',
   'R&D & Process Optimisation': '/images/R&D & Process Optimisation.png',
   'Quality Control & Validation': '/images/Quality Control & Validation.png',
 };
@@ -103,11 +103,11 @@ const Capabilities = () => {
 
                   {/* Right Side - Image */}
                   <div className="flex-shrink-0 w-full sm:w-32 md:w-40 lg:w-48 h-32 md:h-40 lg:h-48 mt-4 sm:mt-0">
-                    <div className="relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden">
+                    <div className="relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-gradient-to-br from-rose/10 to-blush/20">
                       <img
                         src={image}
                         alt={capability.title}
-                        className="w-full h-full object-contain"
+                        className="w-full h-full object-cover"
                       />
                     </div>
                   </div>

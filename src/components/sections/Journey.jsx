@@ -11,9 +11,8 @@ const iconMap = {
 
 // Image mapping for each milestone
 const milestoneImages = {
-  '2011': '/images/home2.jpg',
-  '2024': '/images/sourcing-facility.jpg',
-  '2025': '/images/about-facility.jpg',
+  '2011': '/images/2011.png',
+  '2025': '/images/2000.png',
 };
 
 const Journey = () => {
