@@ -72,7 +72,7 @@ const Journey = () => {
           <div className="hidden lg:block absolute top-32 left-0 right-0 h-0.5 bg-primary/30" />
 
           {/* Timeline Items */}
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid lg:grid-cols-3 gap-8 items-center">
             {journey.milestones.map((milestone, index) => {
               const Icon = iconMap[milestone.icon] || FlaskConical;
               
@@ -96,7 +96,7 @@ const Journey = () => {
                   <motion.div
                     whileHover={{ y: -8, scale: 1.02 }}
                     transition={{ duration: 0.3 }}
-                    className="bg-white rounded-3xl overflow-hidden shadow-xl border-4 border-white hover:border-primary/20 transition-all"
+                    className="bg-white/95 backdrop-blur-sm rounded-3xl overflow-hidden shadow-xl border-4 border-white hover:border-primary/20 transition-all"
                   >
                     {/* Image Section */}
                     <div className="relative h-48 overflow-hidden">
@@ -142,20 +142,37 @@ const Journey = () => {
                 </motion.div>
               );
             })}
+            
+            {/* Button positioned to the right of the second card */}
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              animate={isInView ? { opacity: 1, x: 0 } : {}}
+              transition={{ delay: 1, duration: 0.6 }}
+              className="hidden lg:flex items-center justify-center self-center"
+            >
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="bg-gradient-to-r from-burgundy to-primary text-white px-8 py-4 rounded-full text-base font-semibold shadow-xl hover:shadow-2xl transition-all inline-flex items-center gap-3"
+              >
+                <div className="w-3 h-3 bg-white rounded-full animate-pulse" />
+                Continuing Our Innovation Journey
+              </motion.button>
+            </motion.div>
           </div>
         </div>
 
-        {/* Bottom CTA Button */}
+        {/* Mobile Button - Below cards on mobile/tablet */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 1, duration: 0.6 }}
-          className="mt-16 text-center"
+          className="lg:hidden mt-12 flex justify-center px-4"
         >
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-gradient-to-r from-burgundy to-primary text-white px-10 py-4 rounded-full text-lg font-semibold shadow-xl hover:shadow-2xl transition-all inline-flex items-center gap-2"
+            className="bg-gradient-to-r from-burgundy to-primary text-white px-8 py-4 rounded-full text-base font-semibold shadow-xl hover:shadow-2xl transition-all inline-flex items-center gap-3"
           >
             <div className="w-3 h-3 bg-white rounded-full animate-pulse" />
             Continuing Our Innovation Journey

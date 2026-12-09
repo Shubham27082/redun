@@ -18,9 +18,9 @@ const Products = () => {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          className="text-center mb-12"
+          className="text-center mb-6 md:mb-8 lg:mb-10 px-4"
         >
-          <h2 className="text-4xl lg:text-5xl font-heading font-black text-burgundy mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-burgundy mb-4">
             Our Products
           </h2>
         </motion.div>
@@ -30,12 +30,12 @@ const Products = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.2 }}
-          className="flex justify-center mb-12"
+          className="flex justify-center mb-6 md:mb-8 lg:mb-10 px-4"
         >
-          <div className="inline-flex bg-white rounded-lg shadow-md border border-primary/20 p-1">
+          <div className="inline-flex flex-col sm:flex-row bg-white rounded-lg shadow-md border border-primary/20 p-1 w-full sm:w-auto">
             <button
               onClick={() => setSelectedCategory('all')}
-              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+              className={`px-4 md:px-6 py-2 md:py-3 rounded-md font-semibold transition-all duration-300 text-sm md:text-base ${
                 selectedCategory === 'all'
                   ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
                   : 'text-charcoal hover:bg-gray-50'
@@ -45,7 +45,7 @@ const Products = () => {
             </button>
             <button
               onClick={() => setSelectedCategory('existing')}
-              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+              className={`px-4 md:px-6 py-2 md:py-3 rounded-md font-semibold transition-all duration-300 text-sm md:text-base ${
                 selectedCategory === 'existing'
                   ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
                   : 'text-charcoal hover:bg-gray-50'
@@ -55,7 +55,7 @@ const Products = () => {
             </button>
             <button
               onClick={() => setSelectedCategory('development')}
-              className={`px-6 py-3 rounded-md font-semibold transition-all duration-300 ${
+              className={`px-4 md:px-6 py-2 md:py-3 rounded-md font-semibold transition-all duration-300 text-sm md:text-base ${
                 selectedCategory === 'development'
                   ? 'bg-gradient-to-r from-primary to-rose text-white shadow-md'
                   : 'text-charcoal hover:bg-gray-50'
@@ -66,14 +66,14 @@ const Products = () => {
           </div>
         </motion.div>
 
-        <div className="space-y-16">
+        <div className="space-y-8 md:space-y-10 lg:space-y-12 px-4">
           {filteredProducts.map((product, index) => (
             <motion.div
               key={product.id}
               initial={{ opacity: 0, y: 50 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: index * 0.2 }}
-              className={`grid lg:grid-cols-2 gap-8 lg:gap-12 items-center ${
+              className={`grid lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 items-center ${
                 index % 2 === 1 ? 'lg:direction-rtl' : ''
               }`}
             >

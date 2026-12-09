@@ -199,7 +199,7 @@ export const team = {
       name: "Gurumoorthy Ramamoorthy",
       title: "Founder & Managing Partner",
       bio: "Gurumoorthy is a distinguished Chemical Engineer and an alumnus of the Indian Institute of Technology, Madras. A seasoned industry professional, Gurumoorthy has held senior leadership roles across reputed organizations including Jayant Vitamins Ltd, Galaxy Organics Ltd, Loctite India Pvt. Ltd (a subsidiary of Loctite Corporation, USA), and Asian Paints Ltd. With his extensive global experience, he brings a unique blend of technical expertise, operational insight, and strategic leadership to every endeavor.",
-      image: "/images/team-gurumoorthy.jpg"
+      image: "/images/team-gurumoorthy.jpeg"
     },
     {
       name: "Rajesh Gurumoorthy",

@@ -26,7 +26,7 @@ const Capabilities = () => {
     <section
       id="capabilities"
       ref={ref}
-      className="relative py-20 overflow-hidden bg-gradient-to-br from-rose/20 via-ivory to-white"
+      className="relative py-10 md:py-14 lg:py-16 overflow-hidden bg-gradient-to-br from-rose/20 via-ivory to-white"
     >
       {/* Background Lab Image */}
       <div className="absolute top-0 left-0 w-1/3 h-full opacity-10">
@@ -44,24 +44,24 @@ const Capabilities = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-6 md:mb-10 lg:mb-12 px-4"
         >
-          <div className="inline-block mb-4">
-            <span className="text-sm font-bold text-primary uppercase tracking-widest border-t-2 border-b-2 border-primary py-2 px-6">
+          <div className="inline-block mb-3 md:mb-4">
+            <span className="text-xs md:text-sm font-bold text-primary uppercase tracking-widest border-t-2 border-b-2 border-primary py-2 px-4 md:px-6">
               OUR EXPERTISE
             </span>
           </div>
-          <h2 className="text-5xl lg:text-6xl font-bold mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-3 md:mb-4">
             <span className="text-charcoal">Capabilities & </span>
             <span className="text-primary">Expertise</span>
           </h2>
-          <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed px-4">
             Delivering research-driven pharmaceutical manufacturing solutions through precision, innovation and uncompromising quality.
           </p>
         </motion.div>
 
         {/* Capabilities Grid */}
-        <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto mb-16">
+        <div className="grid sm:grid-cols-1 lg:grid-cols-2 gap-4 md:gap-5 lg:gap-6 max-w-6xl mx-auto mb-6 md:mb-10 lg:mb-12 px-4">
           {capabilities.map((capability, index) => {
             const Icon = iconMap[capability.icon] || FlaskConical;
             const image = capabilityImages[capability.title];
@@ -73,37 +73,37 @@ const Capabilities = () => {
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: index * 0.15 }}
                 whileHover={{ y: -8, scale: 1.02 }}
-                className="group relative bg-white rounded-3xl overflow-hidden shadow-xl border-4 border-white hover:border-primary/20 transition-all"
+                className="group relative bg-white rounded-2xl md:rounded-3xl overflow-hidden shadow-xl border-2 md:border-4 border-white hover:border-primary/20 transition-all"
               >
                 {/* Red left border accent */}
                 <div className="absolute left-0 top-0 bottom-0 w-1 bg-primary group-hover:w-2 transition-all" />
 
-                <div className="flex items-center gap-6 p-8">
+                <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 md:gap-6 p-4 md:p-6 lg:p-8">
                   {/* Left Side - Icon and Text */}
-                  <div className="flex-1">
+                  <div className="flex-1 w-full">
                     {/* Icon */}
                     <motion.div
                       whileHover={{ rotate: 360, scale: 1.1 }}
                       transition={{ duration: 0.6 }}
-                      className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6 shadow-lg"
+                      className="w-12 h-12 md:w-14 md:h-14 lg:w-16 lg:h-16 bg-primary rounded-xl md:rounded-2xl flex items-center justify-center mb-3 md:mb-4 lg:mb-6 shadow-lg"
                     >
-                      <Icon className="w-8 h-8 text-white" strokeWidth={2.5} />
+                      <Icon className="w-6 h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white" strokeWidth={2.5} />
                     </motion.div>
 
                     {/* Title */}
-                    <h3 className="text-xl font-bold text-primary mb-3 leading-tight">
+                    <h3 className="text-base md:text-lg lg:text-xl font-bold text-primary mb-2 md:mb-3 leading-tight">
                       {capability.title}
                     </h3>
 
                     {/* Description */}
-                    <p className="text-gray-600 leading-relaxed text-sm">
+                    <p className="text-gray-600 leading-relaxed text-xs md:text-sm">
                       {capability.description}
                     </p>
                   </div>
 
                   {/* Right Side - Image */}
-                  <div className="flex-shrink-0 w-48 h-48">
-                    <div className="relative w-full h-full rounded-2xl overflow-hidden">
+                  <div className="flex-shrink-0 w-full sm:w-32 md:w-40 lg:w-48 h-32 md:h-40 lg:h-48 mt-4 sm:mt-0">
+                    <div className="relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden">
                       <img
                         src={image}
                         alt={capability.title}
