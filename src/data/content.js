@@ -68,22 +68,26 @@ export const capabilities = [
   {
     title: "API Development & Manufacturing",
     description: "From lab to commercial batches with stringent in-process and final testing.",
-    icon: "flask-conical"
+    icon: "flask-conical",
+    image: "/images/API Development & Manufacturing.png"
   },
   {
     title: "Contract API Manufacturing",
     description: "Production at a GMP-certified site in Peenya, leveraging shared infrastructure and agreed equipment access for efficient scale.",
-    icon: "factory"
+    icon: "factory",
+    image: "/images/Contract Manufacturing.png"
   },
   {
     title: "R&D & Process Optimisation",
     description: "A well-equipped laboratory enabling precision chemistry and robust formulation research.",
-    icon: "atom"
+    icon: "atom",
+    image: "/images/R&D & Process Optimisation.png"
   },
   {
     title: "Quality Control & Validation",
     description: "Robust QC protocols validated by a NABL-accredited laboratory for uncompromised accuracy.",
-    icon: "shield-check"
+    icon: "shield-check",
+    image: "/images/Quality Control & Validation.png"
   }
 ];
 

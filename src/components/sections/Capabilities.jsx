@@ -12,10 +12,10 @@ const iconMap = {
 
 // Map capability images
 const capabilityImages = {
-  'API Development & Manufacturing': '/images/capability-api-development.png',
-  'Contract API Manufacturing': '/images/capability-contract-manufacturing.png',
-  'R&D & Process Optimisation': '/images/capability-rd-process.png',
-  'Quality Control & Validation': '/images/capability-quality-control.png',
+  'API Development & Manufacturing': '/images/API Development & Manufacturing.png',
+  'Contract API Manufacturing': '/images/Contract Manufacturing.png',
+  'R&D & Process Optimisation': '/images/R&D & Process Optimisation.png',
+  'Quality Control & Validation': '/images/Quality Control & Validation.png',
 };
 
 const Capabilities = () => {
