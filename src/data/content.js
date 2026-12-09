@@ -177,7 +177,7 @@ export const products = [
       "Can be used alone or combined with other eye drops",
       "Under development - contact for timeline"
     ],
-    image: "/images/product-brinzolamide.png",
+    image: "/images/product-brinzolamide.jpg",
     status: "Under Development"
   },
   {
