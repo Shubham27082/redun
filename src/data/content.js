@@ -115,7 +115,7 @@ export const products = [
       "Helps reduce hospital readmissions",
       "Made under GMP standards with batch testing"
     ],
-    image: "/images/product-sacubitril-sodium.jpg",
+    image: "/images/pill-box-isolated.jpg",
     status: "Available"
   },
   {
@@ -145,7 +145,7 @@ export const products = [
       "Good corneal penetration",
       "Available for production"
     ],
-    image: "/images/product-nepafenac.png",
+    image: "/images/Nepafenac12.jpg",
     status: "Available"
   },
   
