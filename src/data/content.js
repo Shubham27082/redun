@@ -23,7 +23,7 @@ export const aboutContent = {
   title: "Who We Are",
   subtitle: "A Bangalore-Based API Manufacturer",
   description: "We started Redun Pharma in 2011 with one goal: help India make its own pharmaceutical ingredients instead of importing them. Our team combines decades of chemical engineering experience with modern manufacturing practices. Operating from our GMP-certified facility, we focus on doing things right - quality testing at every step, validated processes, and on-time delivery.",
-  image: "/images/home2.jpg"
+  image: "/images/about-facility.jpg"
 };
 
 export const statistics = [
