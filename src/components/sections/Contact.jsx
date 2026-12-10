@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Mail, Phone, MapPin, Building2, Clock, FlaskConical, MessageCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Clock, FlaskConical, MessageCircle } from 'lucide-react';
 import { companyInfo } from '../../data/content';
 
 const Contact = () => {
@@ -44,7 +44,7 @@ const Contact = () => {
               >
                 <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
-                    <Building2 className="w-8 h-8 text-white" />
+                    <MapPin className="w-8 h-8 text-white" />
                   </div>
                   <div>
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">

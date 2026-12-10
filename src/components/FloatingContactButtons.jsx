@@ -44,14 +44,8 @@ const FloatingContactButtons = () => {
         {/* Pulse Animation Ring */}
         <span className="absolute inset-0 rounded-full bg-green-500/30 animate-ping" />
         
-        {/* WhatsApp Icon - Using custom image */}
-        <div className="w-11 h-11 md:w-12 md:h-12 relative z-10 group-hover:rotate-12 transition-transform duration-300">
-          <img 
-            src="/images/whatsapp-icon-design.png" 
-            alt="WhatsApp" 
-            className="w-full h-full object-contain"
-          />
-        </div>
+        {/* WhatsApp Icon - Direct SVG or Lucide Icon */}
+        <MessageCircle className="w-6 h-6 md:w-7 md:h-7 text-white relative z-10 group-hover:rotate-12 transition-transform duration-300" fill="currentColor" />
         
         {/* Tooltip */}
         <span className="absolute right-full mr-3 px-3 py-2 bg-charcoal text-white text-sm font-medium rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
