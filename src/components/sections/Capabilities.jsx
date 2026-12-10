@@ -13,7 +13,7 @@ const iconMap = {
 // Map capability images
 const capabilityImages = {
   'API Development & Manufacturing': '/images/API Development & Manufacturing1.png',
-  'API Manufacturing in Leased Facility': '/images/API Manufacturing in Leased Facility.png',
+  'API Manufacturing in Leased Dedicated Separate Facility': '/images/API Manufacturing in Leased Facility.png',
   'R&D & Process Optimisation': '/images/R&D & Process Optimisation.png',
   'Quality Control & Validation': '/images/Quality Control & Validation.png',
 };

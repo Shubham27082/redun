@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Mail, Phone, MapPin, Building2, Clock, FlaskConical } from 'lucide-react';
+import { Mail, Phone, MapPin, Building2, Clock, FlaskConical, MessageCircle } from 'lucide-react';
 import { companyInfo } from '../../data/content';
 
 const Contact = () => {
@@ -61,7 +61,7 @@ const Contact = () => {
                 </div>
               </motion.div>
 
-              {/* Email Card */}
+              {/* Email Cards - Both Addresses */}
               <motion.a
                 href={`mailto:${companyInfo.email}`}
                 initial={{ opacity: 0, y: 20 }}
@@ -74,12 +74,15 @@ const Contact = () => {
                   <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center flex-shrink-0">
                     <Mail className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
+                  <div className="flex-1">
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">
                       EMAIL US
                     </div>
-                    <div className="text-xl font-bold text-primary">
+                    <div className="text-lg font-bold text-primary mb-1">
                       {companyInfo.email}
+                    </div>
+                    <div className="text-base font-semibold text-primary/80">
+                      {companyInfo.email2}
                     </div>
                   </div>
                 </div>
@@ -100,9 +103,35 @@ const Contact = () => {
                   </div>
                   <div>
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">
-                      CALL US
+                      CALL / MOBILE
                     </div>
                     <div className="text-xl font-bold text-primary">
+                      {companyInfo.phone}
+                    </div>
+                  </div>
+                </div>
+              </motion.a>
+
+              {/* WhatsApp Card */}
+              <motion.a
+                href={`https://wa.me/${companyInfo.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ delay: 0.45 }}
+                whileHover={{ scale: 1.02 }}
+                className="block bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all"
+              >
+                <div className="flex items-center gap-6">
+                  <div className="w-16 h-16 bg-green-500/10 rounded-2xl flex items-center justify-center flex-shrink-0">
+                    <MessageCircle className="w-8 h-8 text-green-600" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">
+                      WHATSAPP
+                    </div>
+                    <div className="text-xl font-bold text-green-600">
                       {companyInfo.phone}
                     </div>
                   </div>

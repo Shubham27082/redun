@@ -3,9 +3,11 @@
 export const companyInfo = {
   name: "Redun Pharma LLP",
   tagline: "Pioneering Innovative API Manufacturing Solutions",
-  description: "Delivering excellence in Active Pharmaceutical Ingredients and formulations through innovation, compliance, and sustainability.",
+  description: "Specialising in the production of Active Pharmaceutical Ingredients (APIs), founded with the vision to contribute to India's self-reliant pharmaceutical growth.",
   email: "info@redunpharma.com",
+  email2: "csshekhar.pharma@gmail.com",
   phone: "+91 9618213931",
+  whatsapp: "919618213931",
 };
 
 // Navigation links with Blog added
@@ -76,14 +78,14 @@ export const capabilities = [
     image: "/images/API Development & Manufacturing.png"
   },
   {
-    title: "API Manufacturing in Leased Facility",
+    title: "API Manufacturing in Leased Dedicated Separate Facility",
     description: "Production at a GMP-certified site in Peenya, leveraging shared infrastructure and agreed equipment access for efficient scale.",
     icon: "factory",
     image: "/images/API Manufacturing in Leased Facility.png"
   },
   {
     title: "R&D & Process Optimisation",
-    description: "A well-equipped laboratory enabling precision chemistry and robust formulation research.",
+    description: "Well-equipped laboratory enabling precision chemistry and robust API research.",
     icon: "atom",
     image: "/images/R&D & Process Optimisation.png"
   },
@@ -115,7 +117,7 @@ export const products = [
       "Helps reduce hospital readmissions",
       "Made under GMP standards with batch testing"
     ],
-    image: "/images/pill-box-isolated.jpg",
+    image: "/images/Sacubitril Sodium – White powder.jpg",
     status: "Available"
   },
   {
@@ -130,7 +132,7 @@ export const products = [
       "Alternative to separate mixing of ingredients",
       "Quality tested to pharmaceutical standards"
     ],
-    image: "/images/product-sacubitril-valsartan.png",
+    image: "/images/Sacubitril Valsartan Trisodium – White powder.jpg",
     status: "Available"
   },
   {
@@ -145,7 +147,7 @@ export const products = [
       "Good corneal penetration",
       "Available for production"
     ],
-    image: "/images/Nepafenac12.jpg",
+    image: "/images/Nepafenac – Yellow powder.jpg",
     status: "Available"
   },
   
@@ -162,7 +164,7 @@ export const products = [
       "Treatment of DVT and PE",
       "Under development - contact for timeline"
     ],
-    image: "/images/product-apixaban.png",
+    image: "/images/Apixaban – White powder.jpg",
     status: "Under Development"
   },
   {
@@ -177,7 +179,7 @@ export const products = [
       "Can be used alone or combined with other eye drops",
       "Under development - contact for timeline"
     ],
-    image: "/images/product-brinzolamide.jpg",
+    image: "/images/Brinzolamide – White powder.jpg",
     status: "Under Development"
   },
   {
@@ -192,7 +194,7 @@ export const products = [
       "NK-1 receptor antagonist",
       "Under development - contact for timeline"
     ],
-    image: "/images/product-apripotent.png",
+    image: "/images/Aprepitant – White powder.jpg",
     status: "Under Development"
   }
 ];
