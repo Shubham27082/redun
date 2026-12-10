@@ -43,7 +43,7 @@ const Footer = () => {
                 className="h-24 lg:h-32 w-auto mb-5"
               />
               <p className="text-white/80 leading-relaxed mb-5 max-w-md text-[15px]">
-                Specialising in the production and contract development of Active Pharmaceutical Ingredients (APIs) and finished formulations. Founded with the vision to contribute to India's self-reliant pharmaceutical growth.
+                Specialising in the production of Active Pharmaceutical Ingredients (APIs). Founded with the vision to contribute to India's self-reliant pharmaceutical growth.
               </p>
               
               {/* GMP Certification - Prominent Badge */}
