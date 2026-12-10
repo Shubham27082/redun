@@ -3,7 +3,7 @@
 export const companyInfo = {
   name: "Redun Pharma LLP",
   tagline: "Pioneering Innovative API Manufacturing Solutions",
-  description: "Specialising in the production of Active Pharmaceutical Ingredients (APIs), founded with the vision to contribute to India's self-reliant pharmaceutical growth.",
+  description: "Specialising in the production of Active Pharmaceutical Ingredients (APIs). Founded with the vision to contribute to India's self-reliant pharmaceutical growth.",
   email: "info@redunpharma.com",
   email2: "csshekhar.pharma@gmail.com",
   phone: "+91 9618213931",
