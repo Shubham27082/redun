@@ -108,6 +108,15 @@ const Footer = () => {
               </li>
               <li>
                 <a
+                  href={`mailto:${companyInfo.email2}`}
+                  className="flex items-start space-x-3 text-white/75 hover:text-champagne transition-colors duration-300 group"
+                >
+                  <Mail className="w-5 h-5 flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
+                  <span className="text-[15px]">{companyInfo.email2}</span>
+                </a>
+              </li>
+              <li>
+                <a
                   href={`tel:${companyInfo.phone}`}
                   className="flex items-start space-x-3 text-white/75 hover:text-champagne transition-colors duration-300 group"
                 >
