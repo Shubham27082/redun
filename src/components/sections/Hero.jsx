@@ -152,25 +152,6 @@ const Hero = () => {
           </motion.div>
         </div>
       </div>
-
-      {/* Scroll Indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-40"
-      >
-        <motion.button
-          onClick={() => scrollToSection('#about')}
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-          className="flex flex-col items-center space-y-2 text-white/80 hover:text-white transition-colors"
-          aria-label="Scroll down"
-        >
-          <span className="text-sm font-medium">Scroll</span>
-          <ChevronDown className="w-6 h-6" />
-        </motion.button>
-      </motion.div>
     </section>
   );
 };

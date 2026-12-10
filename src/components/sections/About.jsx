@@ -114,25 +114,21 @@ const About = () => {
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
           {/* Image Side */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -50 }}
             transition={{ duration: 0.8, ease: 'easeOut' }}
-            className="relative w-full h-full order-2 lg:order-1"
+            className="relative w-full h-full min-h-[600px] order-2 lg:order-1"
           >
-            {/* Main Image Container */}
-            <div className="relative rounded-3xl overflow-hidden shadow-strong bg-white">
-              <div className="relative overflow-hidden h-[400px] md:h-[500px] lg:h-[550px]">
-                <motion.img
-                  src={aboutContent.image}
-                  alt="Redun Pharma GMP-certified manufacturing facility"
-                  className="w-full h-full object-cover object-center"
-                  whileHover={{ scale: 1.02 }}
-                  transition={{ duration: 0.4 }}
-                />
-              </div>
+            {/* Main Image Container - Full height */}
+            <div className="absolute inset-0 rounded-3xl overflow-hidden shadow-strong">
+              <img
+                src={aboutContent.image}
+                alt="Redun Pharma GMP-certified manufacturing facility"
+                className="w-full h-full object-cover object-center"
+              />
             </div>
 
             {/* Decorative Element - Top Left */}
@@ -140,7 +136,7 @@ const About = () => {
               initial={{ opacity: 0, scale: 0 }}
               animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0 }}
               transition={{ delay: 0.8, duration: 0.5 }}
-              className="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-champagne to-rose/50 rounded-full blur-xl"
+              className="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-champagne to-rose/50 rounded-full blur-xl z-10"
             />
           </motion.div>
 
@@ -149,7 +145,7 @@ const About = () => {
             variants={containerVariants}
             initial="hidden"
             animate={isInView ? 'visible' : 'hidden'}
-            className="order-1 lg:order-2"
+            className="order-1 lg:order-2 flex flex-col min-h-[600px]"
           >
             <motion.p
               variants={itemVariants}
@@ -161,7 +157,7 @@ const About = () => {
             {/* Statistics Grid - Enhanced */}
             <motion.div
               variants={containerVariants}
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 flex-1"
             >
               {statistics.map((stat, index) => (
                 <motion.div
