@@ -45,7 +45,7 @@ const FloatingContactButtons = () => {
         <span className="absolute inset-0 rounded-full bg-green-500/30 animate-ping" />
         
         {/* WhatsApp Icon - Using custom image */}
-        <div className="w-7 h-7 md:w-8 md:h-8 relative z-10 group-hover:rotate-12 transition-transform duration-300">
+        <div className="w-11 h-11 md:w-12 md:h-12 relative z-10 group-hover:rotate-12 transition-transform duration-300">
           <img 
             src="/images/whatsapp-icon-design.png" 
             alt="WhatsApp" 

@@ -130,11 +130,11 @@ const Contact = () => {
                 className="block bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all"
               >
                 <div className="flex items-center gap-6">
-                  <div className="w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0 overflow-hidden">
+                  <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center flex-shrink-0">
                     <img 
                       src="/images/whatsapp-icon-design.png" 
                       alt="WhatsApp" 
-                      className="w-full h-full object-contain"
+                      className="w-14 h-14 object-contain"
                     />
                   </div>
                   <div>
