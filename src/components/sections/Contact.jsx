@@ -43,8 +43,8 @@ const Contact = () => {
                 className="bg-white rounded-3xl p-8 shadow-xl"
               >
                 <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
-                    <MapPin className="w-8 h-8 text-white" />
+                  <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-8 h-8 text-primary" />
                   </div>
                   <div>
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">
@@ -134,7 +134,7 @@ const Contact = () => {
                     <img 
                       src="/images/whatsapp-icon-design.png" 
                       alt="WhatsApp" 
-                      className="w-14 h-14 object-contain"
+                      className="w-11 h-11 object-contain"
                     />
                   </div>
                   <div>
