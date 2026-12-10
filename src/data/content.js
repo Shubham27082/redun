@@ -179,7 +179,7 @@ export const products = [
       "Can be used alone or combined with other eye drops",
       "Under development - contact for timeline"
     ],
-    image: "/images/Brinzolamide – White powder.jpg",
+    image: "/images/Brinzolamide – White powder (2).jpg",
     status: "Under Development"
   },
   {
