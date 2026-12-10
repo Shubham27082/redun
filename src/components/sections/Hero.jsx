@@ -14,7 +14,15 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen w-full flex items-center pt-20 lg:pt-24">
+    <section 
+      id="home" 
+      className="relative w-full flex items-center"
+      style={{
+        minHeight: 'calc(100vh - 80px)',
+        minHeight: 'calc(100svh - 80px)',
+        marginTop: '80px'
+      }}
+    >
       {/* Background Video */}
       <div className="absolute inset-0 w-full h-full z-0">
         <motion.div
@@ -55,14 +63,14 @@ const Hero = () => {
       </div>
 
       {/* Content */}
-      <div className="container-custom relative z-40 w-full py-20 md:py-24 lg:py-32">
+      <div className="container-custom relative z-40 w-full py-8 md:py-10 lg:py-12">
         <div className="max-w-4xl">
           {/* Main Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white mb-6 md:mb-8 leading-[1.15]"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-black text-white mb-4 md:mb-5 leading-[1.1]"
           >
             {companyInfo.tagline.split(' ').map((word, index) => (
               <motion.span
@@ -70,7 +78,7 @@ const Hero = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.5 + index * 0.1, duration: 0.5 }}
-                className="inline-block mr-3 md:mr-4"
+                className="inline-block mr-2 md:mr-3"
               >
                 {word}
               </motion.span>
@@ -82,7 +90,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1, duration: 0.6 }}
-            className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 mb-8 md:mb-10 max-w-3xl leading-relaxed"
+            className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 mb-5 md:mb-6 max-w-3xl leading-relaxed"
           >
             {companyInfo.description}
           </motion.p>
@@ -92,7 +100,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}
-            className="flex flex-col sm:flex-row flex-wrap gap-4 mb-10 md:mb-16"
+            className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 mb-6 md:mb-8"
           >
             <motion.a
               href="#contact"
@@ -102,7 +110,7 @@ const Hero = () => {
               }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="btn-primary text-base md:text-lg px-8 md:px-10 py-4 md:py-5 shadow-strong text-center"
+              className="btn-primary text-sm md:text-base lg:text-lg px-6 md:px-8 py-3 md:py-4 shadow-strong text-center"
             >
               Start Your Enquiry
             </motion.a>
@@ -115,7 +123,7 @@ const Hero = () => {
               }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center justify-center px-8 md:px-10 py-4 md:py-5 text-base md:text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-lg transition-all duration-300 hover:bg-white/20"
+              className="inline-flex items-center justify-center px-6 md:px-8 py-3 md:py-4 text-sm md:text-base lg:text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-lg transition-all duration-300 hover:bg-white/20"
             >
               Learn More
             </motion.a>
@@ -126,26 +134,26 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.4, duration: 0.6 }}
-            className="flex flex-wrap items-center gap-4 md:gap-6"
+            className="flex flex-wrap items-center gap-3 md:gap-4"
           >
             {/* Prominent GMP Badge */}
-            <div className="flex items-center space-x-2 md:space-x-3 bg-primary/20 backdrop-blur-md border-2 border-primary/50 rounded-lg px-4 md:px-6 py-2 md:py-3">
-              <div className="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
-                <span className="text-white text-base md:text-lg font-bold">✓</span>
+            <div className="flex items-center space-x-2 bg-primary/20 backdrop-blur-md border-2 border-primary/50 rounded-lg px-3 md:px-4 py-2">
+              <div className="w-7 h-7 md:w-8 md:h-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-sm md:text-base font-bold">✓</span>
               </div>
-              <span className="text-white text-sm md:text-base font-bold">GMP Certified</span>
+              <span className="text-white text-xs md:text-sm font-bold">GMP Certified</span>
             </div>
             
             <div className="flex items-center space-x-2 text-white/80">
-              <div className="w-6 h-6 md:w-8 md:h-8 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
-                <span className="text-white text-xs md:text-sm font-bold">✓</span>
+              <div className="w-6 h-6 md:w-7 md:h-7 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-xs font-bold">✓</span>
               </div>
               <span className="text-xs md:text-sm font-medium">Quality Controlled</span>
             </div>
             
             <div className="flex items-center space-x-2 text-white/80">
-              <div className="w-6 h-6 md:w-8 md:h-8 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
-                <span className="text-white text-xs md:text-sm font-bold">✓</span>
+              <div className="w-6 h-6 md:w-7 md:h-7 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                <span className="text-white text-xs font-bold">✓</span>
               </div>
               <span className="text-xs md:text-sm font-medium">ISO Standards</span>
             </div>

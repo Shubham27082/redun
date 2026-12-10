@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import FloatingContactButtons from './components/FloatingContactButtons';
 import Home from './pages/Home';
 import Blog from './pages/Blog';
 import BlogArticle from './pages/BlogArticle';
@@ -28,6 +29,7 @@ function App() {
             <Route path="/blog/:slug" element={<BlogArticle />} />
           </Routes>
           <Footer />
+          <FloatingContactButtons />
         </div>
       </Router>
     </HelmetProvider>
