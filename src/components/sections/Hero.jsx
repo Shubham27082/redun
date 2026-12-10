@@ -14,7 +14,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="relative h-screen w-full flex items-center overflow-hidden">
+    <section id="home" className="relative min-h-screen w-full flex items-center pt-20 lg:pt-24">
       {/* Background Video */}
       <div className="absolute inset-0 w-full h-full z-0">
         <motion.div
@@ -55,14 +55,14 @@ const Hero = () => {
       </div>
 
       {/* Content */}
-      <div className="container-custom relative z-40 py-32 md:py-36 lg:py-40">
-        <div className="max-w-4xl pt-8 md:pt-12 lg:pt-16">
+      <div className="container-custom relative z-40 w-full py-20 md:py-24 lg:py-32">
+        <div className="max-w-4xl">
           {/* Main Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white mb-4 md:mb-6 leading-tight"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white mb-6 md:mb-8 leading-[1.15]"
           >
             {companyInfo.tagline.split(' ').map((word, index) => (
               <motion.span
@@ -70,7 +70,7 @@ const Hero = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.5 + index * 0.1, duration: 0.5 }}
-                className="inline-block mr-3"
+                className="inline-block mr-3 md:mr-4"
               >
                 {word}
               </motion.span>
@@ -82,7 +82,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1, duration: 0.6 }}
-            className="text-lg sm:text-xl md:text-2xl text-white/90 mb-8 md:mb-10 max-w-3xl leading-relaxed"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 mb-8 md:mb-10 max-w-3xl leading-relaxed"
           >
             {companyInfo.description}
           </motion.p>
@@ -92,7 +92,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}
-            className="flex flex-col sm:flex-row flex-wrap gap-4"
+            className="flex flex-col sm:flex-row flex-wrap gap-4 mb-10 md:mb-16"
           >
             <motion.a
               href="#contact"
@@ -126,7 +126,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.4, duration: 0.6 }}
-            className="mt-10 md:mt-16 flex flex-wrap items-center gap-4 md:gap-8"
+            className="flex flex-wrap items-center gap-4 md:gap-6"
           >
             {/* Prominent GMP Badge */}
             <div className="flex items-center space-x-2 md:space-x-3 bg-primary/20 backdrop-blur-md border-2 border-primary/50 rounded-lg px-4 md:px-6 py-2 md:py-3">
