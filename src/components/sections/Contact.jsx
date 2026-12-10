@@ -62,31 +62,37 @@ const Contact = () => {
               </motion.div>
 
               {/* Email Cards - Both Addresses */}
-              <motion.a
-                href={`mailto:${companyInfo.email}`}
+              <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: 0.3 }}
-                whileHover={{ scale: 1.02 }}
-                className="block bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all"
+                className="bg-white rounded-3xl p-8 shadow-xl"
               >
-                <div className="flex items-center gap-6">
+                <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center flex-shrink-0">
                     <Mail className="w-8 h-8 text-primary" />
                   </div>
                   <div className="flex-1">
-                    <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">
+                    <div className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">
                       EMAIL US
                     </div>
-                    <div className="text-lg font-bold text-primary mb-1">
+                    <motion.a
+                      href={`mailto:${companyInfo.email}`}
+                      whileHover={{ scale: 1.02 }}
+                      className="block text-lg font-bold text-primary mb-2 hover:underline transition-all"
+                    >
                       {companyInfo.email}
-                    </div>
-                    <div className="text-base font-semibold text-primary/80">
+                    </motion.a>
+                    <motion.a
+                      href={`mailto:${companyInfo.email2}`}
+                      whileHover={{ scale: 1.02 }}
+                      className="block text-base font-semibold text-primary/80 hover:underline transition-all"
+                    >
                       {companyInfo.email2}
-                    </div>
+                    </motion.a>
                   </div>
                 </div>
-              </motion.a>
+              </motion.div>
 
               {/* Phone Card */}
               <motion.a
