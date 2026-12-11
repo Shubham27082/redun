@@ -96,9 +96,14 @@ const Team = () => {
               <motion.div
                 key={index}
                 whileHover={{ y: -5 }}
-                className="bg-gradient-to-br from-rose/20 to-blush rounded-xl text-center shadow-soft hover:shadow-medium transition-all p-6"
+                className={`bg-gradient-to-br from-rose/20 to-blush rounded-xl text-center transition-all p-6 ${
+                  member.name === 'S.Chandrashekhar' 
+                    ? 'shadow-xl hover:shadow-2xl border-2 border-primary/20' 
+                    : 'shadow-soft hover:shadow-medium'
+                }`}
               >
-                <div className="text-xl font-bold text-burgundy mb-2 whitespace-nowrap">{member.name}</div>
+                <div className="text-xl font-bold text-burgundy mb-3">{member.name}</div>
+                <div className="w-16 h-1 bg-primary mx-auto mb-3 rounded-full"></div>
                 <div className="text-sm text-charcoal/70">{member.role}</div>
               </motion.div>
             ))}
