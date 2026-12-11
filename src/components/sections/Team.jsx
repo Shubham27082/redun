@@ -91,14 +91,14 @@ const Team = () => {
           transition={{ delay: 0.6 }}
         >
           <h3 className="text-2xl font-bold text-burgundy mb-8 text-center">Rest of the Team</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {team.restOfTeam.map((member, index) => (
               <motion.div
                 key={index}
                 whileHover={{ y: -5 }}
-                className="bg-gradient-to-br from-rose/20 to-blush rounded-xl p-6 text-center shadow-soft hover:shadow-medium transition-all"
+                className="bg-gradient-to-br from-rose/20 to-blush rounded-xl text-center shadow-soft hover:shadow-medium transition-all p-6"
               >
-                <div className="text-xl font-bold text-burgundy mb-2">{member.name}</div>
+                <div className="text-xl font-bold text-burgundy mb-2 whitespace-nowrap">{member.name}</div>
                 <div className="text-sm text-charcoal/70">{member.role}</div>
               </motion.div>
             ))}

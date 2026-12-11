@@ -85,7 +85,7 @@ const Contact = () => {
                     <motion.a
                       href={`mailto:${companyInfo.email2}`}
                       whileHover={{ scale: 1.02 }}
-                      className="block text-lg font-bold text-primary hover:underline transition-all"
+                      className="block text-xl font-bold text-primary hover:underline transition-all"
                     >
                       {companyInfo.email2}
                     </motion.a>

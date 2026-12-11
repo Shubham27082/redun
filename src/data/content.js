@@ -216,6 +216,10 @@ export const team = {
   ],
   restOfTeam: [
     {
+      name: "S.Chandrashekhar",
+      role: "Marketing"
+    },
+    {
       name: "Dr. Niranjan Gokhale",
       role: "Research & Development"
     },
@@ -226,10 +230,6 @@ export const team = {
     {
       name: "Sujit Save",
       role: "Production"
-    },
-    {
-      name: "Seshadri Chandrasekar",
-      role: "Marketing"
     }
   ]
 };
